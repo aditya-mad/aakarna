@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary_light">#B45309</color>
+    <color name="primary_dark">#F59E0B</color>
+    <color name="background_light">#F8F9FA</color>
+    <color name="background_dark">#0B0E14</color>
+    <color name="surface_light">#FFFFFF</color>
+    <color name="surface_dark">#141923</color>
+    <color name="sentry_jade">#0D9488</color>
+    <color name="sentry_emerald">#10B981</color>
+    <color name="continuous_crimson">#DC2626</color>
+    <color name="continuous_coral">#F43F5E</color>
+</resources>

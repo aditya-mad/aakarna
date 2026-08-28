@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Aakarna</string>
+    <string name="app_name_telugu">ఆకర్ణ • Aakarna</string>
+    <string name="app_tagline">To listen attentively / Retrospective audio dashcam</string>
+    <string name="tile_label">Aakarna Sentry</string>
+    <string name="tile_subtitle_active">Buffer Active</string>
+    <string name="tile_subtitle_idle">Idle</string>
+    
+    <!-- Notification strings -->
+    <string name="notification_channel_name">Aakarna Audio Sentry</string>
+    <string name="notification_channel_desc">Shows ongoing audio capture buffer status and quick actions</string>
+    <string name="notification_title_rolling">Aakarna Rolling Sentry</string>
+    <string name="notification_title_continuous">Aakarna Continuous Recording</string>
+    <string name="notification_action_save">Save Buffer</string>
+    <string name="notification_action_continuous">Switch to Continuous</string>
+    <string name="notification_action_rolling">Switch to Rolling</string>
+    <string name="notification_action_stop">Stop</string>
+</resources>
